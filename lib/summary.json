@@ -1,0 +1,103 @@
+{
+  "readAt": "2026-12-13T03:13:38.856Z",
+  "rules": 1,
+  "total": 18916,
+  "companies": 888,
+  "said": {
+    "sponsorship": 1460,
+    "restricted": 3351,
+    "pay": 10889,
+    "office": 4443,
+    "years": 9020,
+    "payOnlyInText": 5769
+  },
+  "speedrun": {
+    "total": 223,
+    "sponsorship": 13,
+    "pay": 89,
+    "office": 68,
+    "years": 112
+  },
+  "experienceCheck": {
+    "compared": 8386,
+    "agree": 8222
+  },
+  "examples": {
+    "visa": {
+      "open": 685,
+      "byFilter": 17948,
+      "byFinePrint": 283,
+      "reasons": {
+        "field": 14172,
+        "place": 1008,
+        "years": 1611,
+        "level": 318,
+        "intern": 875,
+        "onsite": 0,
+        "status": 243,
+        "office": 1,
+        "degree": 0,
+        "student": 3
+      },
+      "sponsors": 29,
+      "ask": 43
+    },
+    "greencard": {
+      "open": 1073,
+      "byFilter": 17353,
+      "byFinePrint": 490,
+      "reasons": {
+        "field": 15748,
+        "place": 282,
+        "years": 555,
+        "level": 0,
+        "intern": 770,
+        "onsite": 0,
+        "status": 472,
+        "office": 0,
+        "degree": 14,
+        "student": 2
+      },
+      "sponsors": 0,
+      "ask": 1
+    },
+    "parent": {
+      "open": 99,
+      "byFilter": 18789,
+      "byFinePrint": 28,
+      "reasons": {
+        "field": 18631,
+        "place": 40,
+        "years": 10,
+        "level": 0,
+        "intern": 61,
+        "onsite": 47,
+        "status": 0,
+        "office": 28,
+        "degree": 0,
+        "student": 0
+      },
+      "sponsors": 0,
+      "ask": 0
+    },
+    "nodegree": {
+      "open": 607,
+      "byFilter": 18284,
+      "byFinePrint": 25,
+      "reasons": {
+        "field": 17479,
+        "place": 526,
+        "years": 207,
+        "level": 31,
+        "intern": 43,
+        "onsite": 0,
+        "status": 0,
+        "office": 0,
+        "degree": 23,
+        "student": 0
+      },
+      "sponsors": 0,
+      "ask": 0
+    }
+  }
+}
