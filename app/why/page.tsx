@@ -40,6 +40,10 @@ export default function Why() {
         <p>
           That’s why silence is its own answer here. Fineprint never treats “didn’t say” as yes or no. It shows you the gap and gives you the question to send.
         </p>
+        <p>
+          Speedrun’s own <a href={`${SPEEDRUN}/jobs/x-5c268fc2`}>Product Engineer post</a> is a good example. When I read it in December 2026, it said the application form asks whether you’d need visa sponsorship,
+          but not whether the role offers it. It didn’t mention pay either. Two short lines would answer both.
+        </p>
 
         <h2>Why this, and not a better match score</h2>
         <p>
