@@ -224,8 +224,8 @@ function OpenRoles({ board, verdicts, t, you, onPick, freshDays }: { board: Boar
   const [only, setOnly] = useState<"all" | "speedrun" | "yes">("all");
   const open = useMemo(() => {
     const ids = verdicts.flatMap((v, i) => (v.reason === null ? [i] : []));
-    // Says yes first, then Speedrun companies, then newest. Within a group, deal one
-    // role per company per round so a single large employer can't fill the screen.
+    // Says yes first, then Speedrun companies, then newest. Each company gets two roles
+    // before anyone gets a third, so a single large employer can't fill the screen.
     const score = (i: number) => (verdicts[i].yes >= 0 ? 0 : 2) + (board.companies[board.roles[i].company][2] === 0 ? 0 : 1);
     const dealt = new Map<string, number>();
     const round = new Map(ids.map((i) => {
@@ -233,7 +233,8 @@ function OpenRoles({ board, verdicts, t, you, onPick, freshDays }: { board: Boar
       dealt.set(k, r + 1);
       return [i, r];
     }));
-    return ids.sort((a, b) => score(a) - score(b) || round.get(a)! - round.get(b)! || a - b);
+    const extra = (i: number) => (round.get(i)! < 2 ? 0 : 1);
+    return ids.sort((a, b) => extra(a) - extra(b) || score(a) - score(b) || round.get(a)! - round.get(b)! || a - b);
   }, [verdicts, board]);
   const speedrun = open.filter((i) => board.companies[board.roles[i].company][2] === 0);
   const list = only === "speedrun" ? speedrun : only === "yes" ? open.filter((i) => verdicts[i].yes >= 0) : open;
